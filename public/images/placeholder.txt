@@ -1,0 +1,5 @@
+Este directorio contendrá las imágenes generadas por el script generate_images.js.
+
+Para generar las imágenes, ejecuta:
+
+BLACKBOX_API_KEY=tu_api_key node generate_images.js
